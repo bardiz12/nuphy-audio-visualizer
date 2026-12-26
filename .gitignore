@@ -1,0 +1,6 @@
+/nuphy-audio-visualizer
+/result
+/result-*
+*.test
+*.out
+.DS_Store
